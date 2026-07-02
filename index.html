@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For You</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+    <!-- landing page -->
+    <div class="landing" id="landing">
+        <!-- landing background elements -->
+        <div class="l-bfly" style="top:15%;left:10%;animation-delay:-2s"></div>
+        <div class="l-bfly" style="top:25%;right:12%;animation-delay:-5s;opacity:0.2"></div>
+        <div class="l-bfly" style="bottom:30%;left:8%;animation-delay:-8s;opacity:0.15"></div>
+        <div class="l-bfly" style="bottom:35%;right:10%;animation-delay:-3s;opacity:0.18"></div>
+
+        <div id="landingFall"></div>
+
+        <div class="landing-content">
+            <div class="landing-rose-icon">&#127802;</div>
+            <div class="landing-text">
+                <span class="landing-line1">you are my</span>
+                <span class="landing-line2">flower</span>
+            </div>
+                <div class="landing-btn" id="enterBtn">
+                <span class="landing-arrow">&rarr;</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- kiss page -->
+    <div class="kiss-page" id="kissPage">
+        <div class="kiss-content">
+            <div class="kiss-emoji" id="kissBtn">&#128536;</div>
+            <div class="kiss-text" id="kissHeart">&#10084;</div>
+            <div id="kissHeartsContainer"></div>
+        </div>
+    </div>
+
+    <!-- rose page -->
+    <div class="rose-page" id="rosePage">
+        <div class="scene">
+            <div class="globe-circle"></div>
+
+            <div class="moon"></div>
+            <div class="moon-glow"></div>
+
+            <div id="stars"></div>
+
+            <div class="bfly-c" style="animation: orbit1 14s linear infinite;">
+                <div class="bfly" style="animation-duration: 5s"><div class="bfly-wing bl"></div><div class="bfly-wing br"></div><div class="bfly-body"></div></div>
+            </div>
+            <div class="bfly-c" style="animation: orbit2 18s linear infinite reverse;">
+                <div class="bfly" style="animation-duration: 6s"><div class="bfly-wing bl"></div><div class="bfly-wing br"></div><div class="bfly-body"></div></div>
+            </div>
+
+            <div id="roseWrap"></div>
+
+            <div id="globeParticles"></div>
+        </div>
+
+        <div class="text-for-you">for you</div>
+        <div class="text-love">
+            love you battey
+            <span class="heart">&hearts;</span>
+        </div>
+
+        <div class="hidden-message" id="hiddenMsg"></div>
+
+        <div class="next-arrow" id="nextArrow">&darr;</div>
+    </div>
+
+    <!-- letter page -->
+    <div class="letter-page" id="letterPage">
+        <!-- background -->
+        <div class="l-bfly" style="top:12%;left:8%;animation-delay:-3s;opacity:0.15"></div>
+        <div class="l-bfly" style="bottom:25%;right:10%;animation-delay:-7s;opacity:0.12"></div>
+        <div class="l-bfly" style="top:40%;left:5%;animation-delay:-11s;opacity:0.1"></div>
+        <div id="letterFall"></div>
+
+        <div class="letter-scroll">
+            <div class="letter-heart">&#10084;</div>
+            <div class="letter-text">
+                <p>إلى بطتتي ، أجمل حاجة في حياتي ❤️</p>
+                <p>أنا مش بعرف أوصف كل اللي جوايا بالكلام، بس كل اللي أعرفه إنك أجمل حاجة حصلت في حياتي. من يوم ما دخلتي حياتي وكل حاجة اتغيرت للأحسن، بقيتي النور اللي بينور أيامي والسبب اللي بيخليني أبتسم حتى في أصعب الأوقات.</p>
+                <p>أنتِ مش مجرد شخص بحبه، أنتِ جزء من روحي وقلبي، وأكتر حد بيفهمني وبيخليني أحس بالأمان والراحة. بجد مش قادر أتخيل حياتي من غيرك، لأنك كل حاجة بالنسبالي.</p>
+                <p>أنا بحبك حب أكبر من أي كلام ممكن يوصفه، ووعد مني إني أفضل جنبك وأساندك وأحافظ عليكي بكل اللي أقدر عليه. نفسي أكمل عمري كله معاكي، وأشوف كل أحلامنا وهي بتتحقق سوا، وأفضل كل يوم أحبك أكتر من اليوم اللي قبله.</p>
+                <p>بحبك جدًا، وهفضل أحبك مهما مرت الأيام والسنين، لأنك ببساطة أحلى حاجة في حياتي كلها. ❤️</p>
+            </div>
+            <div class="letter-heart bot">&#10084;</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
